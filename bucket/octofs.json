@@ -1,16 +1,16 @@
 {
-  "version": "0.29.2",
+  "version": "0.29.3",
   "description": "Rust MCP filesystem server for AI coding agents: view, edit, batch-edit, shell, search, hash-verified line ids, SSH/SFTP",
   "homepage": "https://octomind.run/product/octofs/",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Muvon/octofs/releases/download/0.29.2/octofs-0.29.2-x86_64-pc-windows-msvc.zip",
-      "hash": "776d696a8bb609e72a8f90db48e2e94cf8f0fcb237ff01c36e797c5b36aa5e57"
+      "url": "https://github.com/Muvon/octofs/releases/download/0.29.3/octofs-0.29.3-x86_64-pc-windows-msvc.zip",
+      "hash": "317f1c2101e4251708b8ca0dccf986ba669465c54ee3e698d533470046cbb3ec"
     },
     "arm64": {
-      "url": "https://github.com/Muvon/octofs/releases/download/0.29.2/octofs-0.29.2-aarch64-pc-windows-msvc.zip",
-      "hash": "e574fefb2cd9243be7896ff4342f6f542e0667b75f2f38d2697b725651aac8cb"
+      "url": "https://github.com/Muvon/octofs/releases/download/0.29.3/octofs-0.29.3-aarch64-pc-windows-msvc.zip",
+      "hash": "6f7bd1263d0d444128a6763fed87518122d9cfd9241c080c8c21243e2c9ba5af"
     }
   },
   "bin": "octofs.exe",
