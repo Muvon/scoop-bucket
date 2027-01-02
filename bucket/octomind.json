@@ -1,16 +1,16 @@
 {
-  "version": "0.86.4",
+  "version": "0.87.1",
   "description": "Open-source AI coding agent that burns fewer tokens. Works with any model and MCP tools, in your terminal, in CI or as a daemon.",
   "homepage": "https://octomind.run",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/Muvon/octomind/releases/download/0.86.4/octomind-0.86.4-x86_64-pc-windows-msvc.zip",
-      "hash": "229172d0f5a76214cb46d7d8a1f44c174f531aa4fc939f8ef0c6011da27789bf"
+      "url": "https://github.com/Muvon/octomind/releases/download/0.87.1/octomind-0.87.1-x86_64-pc-windows-msvc.zip",
+      "hash": "c49d9a2be51a5794790b8bc651f33fb76e4aa29a1ba15eaf6c3eb7fcad908fff"
     },
     "arm64": {
-      "url": "https://github.com/Muvon/octomind/releases/download/0.86.4/octomind-0.86.4-aarch64-pc-windows-msvc.zip",
-      "hash": "f6d698c3092bfa78bb4e9c1720ef32985b83289b2559ec37cf91a0f306094e11"
+      "url": "https://github.com/Muvon/octomind/releases/download/0.87.1/octomind-0.87.1-aarch64-pc-windows-msvc.zip",
+      "hash": "1749cf61ec18b74c3dcdb7ac2608b9af98eeea8d234e6f2250835fa803cad431"
     }
   },
   "bin": "octomind.exe",
